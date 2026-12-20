@@ -5,7 +5,7 @@
 
 ```
 ├── ML_OPS.ipynb        # после блоков кода содержится отчёт с benchmark-тестами
-└── UCI_Credit_card.csv # данные для загрузки в модель
+└── Данные для загрузки в модель: [UCI_Credit_card.csv](https://drive.google.com/file/d/1wbY3XFsNU8ZOczuXSj3PwdwYGsz_6JmW/view?usp=sharing) # данные для загрузки в модель 
 ```
 
 ## Этап 2. Cloud Infrastructure as Code — выполнено на ресурсах VK Cloud
