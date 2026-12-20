@@ -11,3 +11,4 @@ s3_key.sh
 secret.tfvars
 
 *.log
+*.csv
