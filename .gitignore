@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+.env
+.env.local
+.env.*.local
+
+s3_key.sh
+secret.tfvars
+
+*.log

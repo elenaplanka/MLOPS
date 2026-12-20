@@ -1,0 +1,30 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  generation: 7
+  labels:
+    app.kubernetes.io/instance: datagerry
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: datagerry
+    app.kubernetes.io/version: 2.2.0
+    argocd.argoproj.io/instance: datagerry
+    helm.sh/chart: datagerry-0.1.0
+  name: datagerry
+  namespace: datagerry
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: cmdb.apps.k8s.advanced.gtp
+    http:
+      paths:
+      - backend:
+          service:
+            name: datagerry-frontend
+            port:
+              number: 80
+        path: /
+        pathType: Prefix
+status:
+  loadBalancer:
+    ingress:
+    - ip: 10.104.215.238

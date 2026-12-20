@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: datagerry-frontend
+  namespace: datagerry
+spec:
+  clusterIP: 10.98.71.78
+  clusterIPs:
+  - 10.98.71.78
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - name: http
+    port: 80
+    protocol: TCP
+    targetPort: 80
+  selector:
+    app: datagerry-frontend
+  sessionAffinity: None
+  type: ClusterIP
+status:
+  loadBalancer: {}
