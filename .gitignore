@@ -9,6 +9,8 @@
 
 s3_key.sh
 secret.tfvars
+*key.pem
+
 
 *.log
 *.csv
